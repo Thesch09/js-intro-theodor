@@ -1,0 +1,41 @@
+@font-face {
+    font-family: "Trajan 3 Pro";
+    src: url("trajan-pro-3-regular_qMO1c/Trajan Pro 3 Regular/Trajan Pro 3 Regular.otf");
+}
+
+body {
+    background-color: rgb(104, 0, 92);
+    color: white;
+    font-family: 'Trajan 3 Pro', serif;
+    margin: 50px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: 'Trajan 3 Pro', serif;
+    background-color: rgb(130, 18, 87);
+    color: white;
+    /*border-style:none;*/
+}
+input {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-family: 'Trajan 3 Pro', serif;
+    background-color: rgb(130, 18, 87);
+    color: white;
+}
+
+#theSmacker {
+    background-color: black;
+}
+#theUnSmacker {
+    background-color: rgb(21, 0, 0);
+}
+#resetScore {
+    color: rgb(255, 58, 58);
+}
+
+.dark-mode{
+    color: rgb(0, 0, 0)
+}
